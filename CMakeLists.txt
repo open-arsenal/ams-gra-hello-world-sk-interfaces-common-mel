@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.15)
+project(mel CXX)
+add_library(mel INTERFACE)
+target_compile_features(mel INTERFACE cxx_std_20)
+target_include_directories(mel INTERFACE include)
