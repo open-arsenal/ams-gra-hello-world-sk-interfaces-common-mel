@@ -130,7 +130,7 @@ namespace ams::iface::mel
 	private:
 		/// Indicates a unique ID assigned to the Security Event
 		UCI_ID securityEventID;
-		/// Indicates timestamp for when the Security Event occured
+		/// Indicates timestamp for when the Security Event occurred
 		std::chrono::nanoseconds eventTimestamp{0};
 		/// Indicates the unique ID assigned to the subsystem reporting the event
 		UCI_ID subsystemID;

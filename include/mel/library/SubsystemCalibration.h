@@ -16,7 +16,7 @@ namespace ams::iface::mel
 		NotSet, /// enum has not been set
 		SubsystemCalibrationCommand,
 		SubsystemStateCommand,
-		MaxExclusive /// maximun enum item
+		MaxExclusive /// maximum enum item
 	};
 
 	/// @brief Indicates a Calibration supported by the Subsystem.

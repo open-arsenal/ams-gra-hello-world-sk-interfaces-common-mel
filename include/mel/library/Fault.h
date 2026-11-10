@@ -37,7 +37,7 @@ namespace ams::iface::mel
 		/// A fault that carries a failed level indicates the failure of a component which may preclude
 		/// the use of a capability. Faults should be tagged with failed if the component state will be marked faulted.
 		Failed,
-		MaxExclusive ///< maximun enum item
+		MaxExclusive ///< maximum enum item
 
 	};
 
@@ -51,7 +51,7 @@ namespace ams::iface::mel
 		Set,		 ///< Fault has occurred
 		Cleared,	 ///< Fault has been cleared
 		Unknown,	 ///< Fault is in an unknown state
-		MaxExclusive ///< maximun enum item
+		MaxExclusive ///< maximum enum item
 	};
 
 	/// @class FaultData

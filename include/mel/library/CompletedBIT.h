@@ -20,7 +20,7 @@ namespace ams::iface::mel
 		Fail,		 ///< Indicates the specific BIT test failed.
 		Interrupted, ///< Indicates the specific BIT test was interrupted and was not completed.
 		NotTested,	 ///< Indicates the specific BIT test was not executed.
-		MaxExclusive ///< maximun enum item
+		MaxExclusive ///< maximum enum item
 	};
 
 	/// @class CompletedBIT_Item

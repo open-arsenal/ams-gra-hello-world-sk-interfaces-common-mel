@@ -10,19 +10,30 @@ This package provides pure virtual interfaces, fundamental types, errors, buffer
 - Databuffers
 - Core commands
 
-## Build
+## Build and validation
 
-You can validate the headers and build the project structure locally:
+Validate headers, build tests, run lint checks, and verify repository documentation locally:
+
+```bash
+make gate
+```
+
+You can also run incremental checks:
 
 ```bash
 make check
+make audit
 ```
 
-The container build validates the environment parity:
+The multi-stage container build validates environment parity and packages the runtime image:
 
 ```bash
-docker build -t common-mel-test -f Containerfile .
+podman build -t common-mel -f Containerfile .
 ```
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the local verification workflow, code style guidelines, and merge request requirements.
 
 ## License
 

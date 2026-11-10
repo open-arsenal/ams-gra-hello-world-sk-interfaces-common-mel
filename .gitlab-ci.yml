@@ -1,0 +1,30 @@
+include:
+  - component: $CI_SERVER_FQDN/$HELLO_WORLD_SK_NAMESPACE/ci-components/hwsk-service@v1.3.1
+    inputs:
+      project_name: "common-mel"
+
+# ── Runner Tuning ─────────────────────────────────────────────────────────────
+
+build-builder-amd64:
+  tags:
+    - $RUNNER_TAG_LINUX_AMD64_LARGE
+
+build-builder-arm64:
+  tags:
+    - $RUNNER_TAG_LINUX_ARM64_LARGE
+
+validate-amd64:
+  tags:
+    - $RUNNER_TAG_LINUX_AMD64_LARGE
+
+validate-arm64:
+  tags:
+    - $RUNNER_TAG_LINUX_ARM64_LARGE
+
+build-runtime-amd64:
+  tags:
+    - $RUNNER_TAG_LINUX_AMD64_LARGE
+
+build-runtime-arm64:
+  tags:
+    - $RUNNER_TAG_LINUX_ARM64_LARGE
