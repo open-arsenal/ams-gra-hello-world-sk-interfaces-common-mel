@@ -139,7 +139,7 @@ namespace ams::iface::mel
 		Shutdown,
 		/// subsystem cannot perform all normal activities.
 		Degraded,
-		/// maximun enum item
+		/// maximum enum item
 		MaxExclusive
 	};
 
@@ -154,7 +154,7 @@ namespace ams::iface::mel
 		NotTransitioning,
 		ShuttingDown,  ///< Subsystem is actively in the process of transitioning to its SHUTDOWN state
 		Transitioning, ///< Indicates Subsystem is actively in the process of transitioning to another state other than SHUTDOWN
-		MaxExclusive   ///< maximun enum item
+		MaxExclusive   ///< maximum enum item
 	};
 
 	/// @enum ComponentState
@@ -172,7 +172,7 @@ namespace ams::iface::mel
 		Degraded,	  ///< degraded but still able to support at least one capability.
 		Disabled,	  ///< not enabled to perform its capabilities or has been disabled for some reason.
 		Faulted,	  ///< incapable of supporting any capabilities.
-		MaxExclusive  ///< maximun enum item
+		MaxExclusive  ///< maximum enum item
 	};
 
 	/// @enum TemperatureState
@@ -187,7 +187,7 @@ namespace ams::iface::mel
 		OverTempWarning,  ///< higher than the normal operating range but has not yet affected component operation
 		OverTempDegraded, ///< Component is operating in a degraded mode due to high component temperature.
 		OverTempShutdown, ///< Component has shut down due to high component temperature.
-		MaxExclusive	  ///< maximun enum item
+		MaxExclusive	  ///< maximum enum item
 	};
 
 	/// @class TemperatureStatus

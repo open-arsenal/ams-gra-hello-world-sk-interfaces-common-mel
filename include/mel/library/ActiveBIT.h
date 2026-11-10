@@ -8,7 +8,7 @@ namespace ams::iface::mel
 {
 	/// @class ActiveBIT
 	/// @brief This type is aligned with the OMS/ UCI SubsystemActiveBIT_Type.
-	/// @Required This class provides data definition in support of required MEL functionality to provide BIT stauts
+	/// @Required This class provides data definition in support of required MEL functionality to provide BIT status
 	/// and must be included as-is in all MEL implementations.
 	class ActiveBIT
 	{

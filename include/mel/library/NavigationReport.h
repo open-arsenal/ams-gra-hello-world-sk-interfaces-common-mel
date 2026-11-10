@@ -19,7 +19,7 @@ namespace ams::iface::mel
 		FreeInertial,
 		GPS,
 		Blended,
-		MaxExclusive ///< maximun enum item
+		MaxExclusive ///< maximum enum item
 	};
 
 	/// @class AttitudeRate

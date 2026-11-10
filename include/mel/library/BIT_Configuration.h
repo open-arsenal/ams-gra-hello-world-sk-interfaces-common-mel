@@ -31,7 +31,7 @@ namespace ams::iface::mel
 		/// the SubsystemStateCommand message, it will interrupt operational functions and capability
 		/// while BIT is in progress.
 		SubsystemInitiated,
-		MaxExclusive ///< maximun enum item
+		MaxExclusive ///< maximum enum item
 	};
 
 	/// @class BIT_Type

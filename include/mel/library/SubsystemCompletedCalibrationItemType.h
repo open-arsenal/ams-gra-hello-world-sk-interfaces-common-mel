@@ -19,7 +19,7 @@ namespace ams::iface::mel
 		Failed,
 		Interrupted,
 		NotCalibrated,
-		MaxExclusive /// maximun enum item
+		MaxExclusive /// maximum enum item
 
 	};
 

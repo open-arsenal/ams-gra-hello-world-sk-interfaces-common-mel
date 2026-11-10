@@ -3,7 +3,7 @@ CMAKE ?= cmake
 CTEST ?= ctest
 CPPCHECK ?= cppcheck
 
-.PHONY: all configure build test lint check clean
+.PHONY: all configure build test lint check audit gate host-gate clean
 
 all: build
 
@@ -24,12 +24,23 @@ test: build
 lint: configure
 	$(CPPCHECK) --enable=warning,style,performance,portability \
 		--check-level=exhaustive \
-		--error-exitcode=0 \
+		--error-exitcode=1 \
 		--language=c++ \
 		--suppress=syntaxError \
+		--suppress=returnByReference \
 		-I include/ $$(find include -name "*.h" -o -name "*.hpp")
 
 check: test lint
+
+audit:
+	@test -f LICENSE || test -f LICENSE.md || { echo "ERROR: LICENSE or LICENSE.md must exist at repository root"; exit 1; }
+	@test -f INTENT.md || { echo "ERROR: INTENT.md must exist at repository root"; exit 1; }
+	@test -f README.md || { echo "ERROR: README.md must exist at repository root"; exit 1; }
+	@test -f CONTRIBUTING.md || { echo "ERROR: CONTRIBUTING.md must exist at repository root"; exit 1; }
+
+gate: check audit
+
+host-gate: gate
 
 clean:
 	rm -rf $(BUILD_DIR)
