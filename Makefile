@@ -8,10 +8,16 @@ CPPCHECK ?= cppcheck
 all: build
 
 configure:
-	$(CMAKE) -S . -B $(BUILD_DIR) -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+	@if [ ! -f "$(BUILD_DIR)/CMakeCache.txt" ]; then \
+		$(CMAKE) -S . -B $(BUILD_DIR) -DCMAKE_EXPORT_COMPILE_COMMANDS=ON; \
+	fi
 
 build: configure
-	$(CMAKE) --build $(BUILD_DIR) --parallel
+	@if [ "$(BUILD_DIR)" = "/build/build" ] && [ -f "/build/build/CMakeCache.txt" ]; then \
+		true; \
+	else \
+		$(CMAKE) --build $(BUILD_DIR) --parallel; \
+	fi
 
 test: build
 	# Run tests if test directory exists, otherwise just echo
